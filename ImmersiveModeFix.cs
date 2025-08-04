@@ -1,6 +1,6 @@
 using UnityEngine;
 
-public class ImmersiveModeController : MonoBehaviour
+public class ImmersiveModeFix : MonoBehaviour
 {
     //para cuando la app o juego se muestre en la pantalla
     private void OnApplicationFocus(bool hasFocus)
@@ -41,3 +41,4 @@ public class ImmersiveModeController : MonoBehaviour
     //si funciona botame tu gaaaaaa
     //-codigo lagarto
 }
+
